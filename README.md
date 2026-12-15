@@ -1,16 +1,15 @@
-## Hi there 👋
+# Anjum Shajith
 
-<!--
-**anjumks223-crypto/anjumks223-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI and automation systems at [VIRTUS](https://teamvirtus.netlify.app). We help creator-founders turn quiet followers and old DMs into paying members and clients.
 
-Here are some ideas to get you started:
+## Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[dm-revive](https://github.com/anjumks223-crypto/dm-revive)**: finds the Instagram conversations you let go quiet, using your own data export. It runs on your computer, so your messages stay there. Early version.
+
+## Tools I work with
+
+Python, n8n, and AI coding assistants.
+
+## Feedback
+
+If dm-revive fails on your export, [open an issue](https://github.com/anjumks223-crypto/dm-revive/issues). Please don't paste any messages or names.
